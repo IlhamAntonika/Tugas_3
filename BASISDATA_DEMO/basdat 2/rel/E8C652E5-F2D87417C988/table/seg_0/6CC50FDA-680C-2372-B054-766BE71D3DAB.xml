@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6CC50FDA-680C-2372-B054-766BE71D3DAB" name="TB_PRODUK">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="produk_id" id="9E2CB98C-9F60-BC84-1124-50568B4C53B6">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Simple UID | NV]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nama_produk" id="FCAE0709-C3B1-0386-3887-4616BD050B0B">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | NV]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>C6608472-F6F5-8E92-C2A8-3F0BA095155E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="harga" id="1670D4C2-EE21-FE27-2A24-88A788BFACB1">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | V - NUMBER(10,2)]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>6F1EC31F-0F37-4E05-916E-86D9EC9EAF78</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="merek" id="57EEDD95-AC7A-C2B3-612C-3CB353796D87">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | NV]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>220C678B-8329-5A1C-A141-A8060EDDFAC8</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tanggal_masuk" id="0B86E080-A07D-715A-F865-B24E5BDB7BE1">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Optional | NV]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="warna" id="7D6F4E90-8AB6-C526-1DE0-D956700224EE">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Optional | NV]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<domain>C4158D06-4990-E556-C244-6BADD53E60F2</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="kompatibilitas" id="E6526415-D719-47A9-1A20-A931F8F9A4FA">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Optional | V - misal: iPhone 15, Samsung S24]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<domain>C6608472-F6F5-8E92-C2A8-3F0BA095155E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="ED54FF30-7D2D-D7F1-99ED-CCCF9B8C0345" name="TB_PRODUK_PK">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9E2CB98C-9F60-BC84-1124-50568B4C53B6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

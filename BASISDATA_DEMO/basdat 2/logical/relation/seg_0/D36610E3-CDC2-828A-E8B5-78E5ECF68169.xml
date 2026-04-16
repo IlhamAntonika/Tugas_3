@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="TB_ITEM_PESANAN_FK0" directorySegmentName="seg_0" id="D36610E3-CDC2-828A-E8B5-78E5ECF68169">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<generatorID>8DFBCB5D-8F07-84C1-6DC9-9E1273B50D9E</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<sourcePk>D6FB34EB-B139-4B57-6720-F86339D512D0</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>FA0A06F7-A865-6EE2-014E-F3E7ABE959CC</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>56F61C65-4655-E485-BF0F-18F8FC37613D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

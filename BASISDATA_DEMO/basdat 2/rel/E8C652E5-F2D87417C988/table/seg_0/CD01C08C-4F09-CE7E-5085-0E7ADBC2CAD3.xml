@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CD01C08C-4F09-CE7E-5085-0E7ADBC2CAD3" name="TB_ITEM_PESANAN">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="item_id" id="97FEBA94-408D-EA31-1800-4A06D6610ADE">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Artificial UID | NV]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pesanan_id" id="74A5AF96-B839-832D-6E28-455E63E071C9">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[FK - Composite UID | NV]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8DFBCB5D-8F07-84C1-6DC9-9E1273B50D9E" referredColumn="16EA52F5-0BDA-4DF6-E303-C26A1D1C7D98"/>
+</associations>
+</Column>
+<Column name="produk_id" id="E995F8D6-E2DA-AC67-BEBF-BF986438CE4C">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[FK - Composite UID | NV]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4B44C327-C226-3891-B129-CD42F600B2EE" referredColumn="9E2CB98C-9F60-BC84-1124-50568B4C53B6"/>
+</associations>
+</Column>
+<Column name="jumlah" id="FFF23AFA-203A-D6F6-0E0C-F1B5C75C26CE">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | V - NUMBER(5,0)]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="harga_satuan" id="D10D32E6-1A46-78FA-0535-19811DB8078C">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | NV - NUMBER(10,2)]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>6F1EC31F-0F37-4E05-916E-86D9EC9EAF78</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="subtotal" id="CC161DFF-24DE-9890-3A47-EF0B62918EC5">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | V - NUMBER(12,2)]]></commentInRDBMS>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+<use>0</use>
+<domain>86912262-94DD-768D-7C6A-7F5E39AC6E67</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A9B71058-246D-E1C2-8B86-A962400E4E88" name="TB_ITEM_PESANAN_PK">
+<sourceDDLFile>DEMO_BASDAT3.sql</sourceDDLFile>
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="97FEBA94-408D-EA31-1800-4A06D6610ADE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F45A2F89-08E2-F609-4546-32BFEFAF8971" name="TB_ITEM_PESANAN_FK0">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="74A5AF96-B839-832D-6E28-455E63E071C9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7FC89590-C52F-8DE2-ECD1-762CD7846006" name="TB_ITEM_PESANAN_FK1">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E995F8D6-E2DA-AC67-BEBF-BF986438CE4C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

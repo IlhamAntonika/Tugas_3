@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="56F61C65-4655-E485-BF0F-18F8FC37613D" name="TB ITEM PESANAN">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<generatorID>CD01C08C-4F09-CE7E-5085-0E7ADBC2CAD3</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="item id" id="7C359C98-102A-2BB6-832D-CC7834A3C407">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<commentInRDBMS><![CDATA[Artificial UID | NV]]></commentInRDBMS>
+<generatorID>97FEBA94-408D-EA31-1800-4A06D6610ADE</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pesanan id" id="6EF0574D-5BBE-6E73-2E6C-48A2B7DBD5B8">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<commentInRDBMS><![CDATA[FK - Composite UID | NV]]></commentInRDBMS>
+<generatorID>D36610E3-CDC2-828A-E8B5-78E5ECF68169</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<referedAttribute>4DF72123-5E09-1E27-141F-AECADC83E761</referedAttribute>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="produk id" id="A474B065-EB8C-8ADC-C06E-F49870318B44">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<commentInRDBMS><![CDATA[FK - Composite UID | NV]]></commentInRDBMS>
+<generatorID>272CD8C1-D13F-4A10-7467-48891489815B</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<referedAttribute>75CB4A1C-39F7-802D-EBA5-C13D0AF2129A</referedAttribute>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="jumlah" id="770B3CBB-A695-3046-9C15-06D86BC7DE9A">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | V - NUMBER(5,0)]]></commentInRDBMS>
+<generatorID>FFF23AFA-203A-D6F6-0E0C-F1B5C75C26CE</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<use>0</use>
+<domain>068D5BFA-AA10-C28C-81E0-035ACDF32303</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="harga satuan" id="FDCBB8E3-A2D9-5590-30FC-1C907FDF7E51">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | NV - NUMBER(10,2)]]></commentInRDBMS>
+<generatorID>D10D32E6-1A46-78FA-0535-19811DB8078C</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<use>0</use>
+<domain>6F1EC31F-0F37-4E05-916E-86D9EC9EAF78</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="subtotal" id="E75E57E6-3179-0991-E064-D260C7ADE32E">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<commentInRDBMS><![CDATA[Mandatory | V - NUMBER(12,2)]]></commentInRDBMS>
+<generatorID>CC161DFF-24DE-9890-3A47-EF0B62918EC5</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<use>0</use>
+<domain>86912262-94DD-768D-7C6A-7F5E39AC6E67</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F0861594-D180-C402-C06D-FAB0B2221C1F" name="TB ITEM PESANAN PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:17:02 UTC</createdTime>
+<generatorID>A9B71058-246D-E1C2-8B86-A962400E4E88</generatorID>
+<ownerDesignName>basdat 2</ownerDesignName>
+<engineerTo>
+<item key="E8C652E5-75B3-B638-6541-F2D87417C988" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7C359C98-102A-2BB6-832D-CC7834A3C407</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

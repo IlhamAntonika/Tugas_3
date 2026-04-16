@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="TB_PRODUK" directorySegmentName="seg_0" id="6CC50FDA-680C-2372-B054-766BE71D3DAB">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="tanggal_masuk" id="0B86E080-A07D-715A-F865-B24E5BDB7BE1">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+</ColumnProxy>
+<ColumnProxy name="harga" id="1670D4C2-EE21-FE27-2A24-88A788BFACB1">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+</ColumnProxy>
+<ColumnProxy name="merek" id="57EEDD95-AC7A-C2B3-612C-3CB353796D87">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+</ColumnProxy>
+<ColumnProxy name="warna" id="7D6F4E90-8AB6-C526-1DE0-D956700224EE">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+</ColumnProxy>
+<ColumnProxy name="produk_id" id="9E2CB98C-9F60-BC84-1124-50568B4C53B6">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+</ColumnProxy>
+<ColumnProxy name="kompatibilitas" id="E6526415-D719-47A9-1A20-A931F8F9A4FA">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+</ColumnProxy>
+<ColumnProxy name="nama_produk" id="FCAE0709-C3B1-0386-3887-4616BD050B0B">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<nameHasQuotes>true</nameHasQuotes>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="TB_PRODUK_PK" id="ED54FF30-7D2D-D7F1-99ED-CCCF9B8C0345">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-04-16 20:16:09 UTC</createdTime>
+<ownerDesignName>basdat 2</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>
