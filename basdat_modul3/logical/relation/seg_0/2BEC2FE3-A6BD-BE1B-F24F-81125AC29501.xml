@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Payment Order FK" directorySegmentName="seg_0" id="2BEC2FE3-A6BD-BE1B-F24F-81125AC29501">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-05 19:57:36 UTC</createdTime>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<sourcePk>6A512472-2420-D294-3147-F4E024DD3AB9</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>992B85B4-8D5B-C1F7-C03A-B6559E63047F</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>06168CDB-9F27-1B86-04AA-08BFC660F3CA</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

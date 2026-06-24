@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="89F69D9D-FEEB-5A70-6C15-D801CB7B7AE8" name="Category">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>FBD64D6E-057F-FAF2-1ADC-3A9F75F33C51</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="category_id" id="668E6304-8C78-2010-31AC-95060772AF3C">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>1CB70239-4C34-FA8E-E372-8015D59B23AD</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="category_name" id="4339D7D9-2D60-EAC5-307E-DEBB3B5B65C0">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>896B817A-134B-1500-830A-5D70B1B32045</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Category_category_id" id="E9DA01B3-5D8F-B2F9-FF14-C305D7A099FB">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>5CF8100E-2989-2625-0E80-1EBD63579404</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FF8E49A3-CC28-E18D-62BF-F5AAF615D9FC" referredColumn="668E6304-8C78-2010-31AC-95060772AF3C"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7B5E17D7-6687-CA76-5D08-38C8C08FEF52" name="Category_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>D890BBD3-760B-99AD-28CE-66AFE0856835</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="668E6304-8C78-2010-31AC-95060772AF3C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2A414D09-D69B-805E-D8D5-22EA66CFF3E4" name="Category_Category_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>A2942315-A69B-8C89-88B7-0380D736401B</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E9DA01B3-5D8F-B2F9-FF14-C305D7A099FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

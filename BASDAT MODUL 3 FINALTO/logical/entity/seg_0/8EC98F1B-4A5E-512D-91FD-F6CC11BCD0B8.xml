@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8EC98F1B-4A5E-512D-91FD-F6CC11BCD0B8" name="PickupLocation">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:10:20 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="location_id" id="CF4EE4EC-8321-8AD9-4F96-EFAA2DB0B4E2">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:10:52 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="location_name" id="4C0C3E30-E25D-0270-615D-39A5E1FCF8BD">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:11:13 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1419A8F6-3036-8C4F-A312-CDF03DEDDFE3" name="PickupLocation PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:11:05 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>CF4EE4EC-8321-8AD9-4F96-EFAA2DB0B4E2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

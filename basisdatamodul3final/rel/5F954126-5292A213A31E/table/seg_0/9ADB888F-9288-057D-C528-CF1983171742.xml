@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9ADB888F-9288-057D-C528-CF1983171742" name="BankTransferPayment">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>D4FD5845-FD74-A521-3AF2-4CA54E57339A</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="bank_name" id="79EB076E-3542-41B8-AF95-7811A9137CA1">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>36C82665-7FC0-E125-F3E5-715CE9EE8340</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="account_number" id="3D273178-8BD2-8238-7086-4E64472D44A5">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>843F58FE-3955-1AB9-7756-0291925C3B7E</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Payment_payment_id" id="D5CA8052-FBC8-741A-965B-0675B93193CF">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>98BDE692-A449-3FEF-A421-FEAF8715A887</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2397041A-B714-9C33-21AE-E32671C8F01A" referredColumn="31FDF6EF-EE46-BE77-6CF8-3B6E012B1B63"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="92CCC533-B9D0-0050-1FAE-7DC6DFF0CD88" name="BankTransferPayment_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>2D5DF65E-226E-C5BE-AAA9-E3101A301B46</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D5CA8052-FBC8-741A-965B-0675B93193CF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7D8EF7C6-9D41-2C0E-F998-2E9E27992E2F" name="BankTransferPayment_Payment_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>7B975ADB-A0B9-50B1-4692-64E45D529E91</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D5CA8052-FBC8-741A-965B-0675B93193CF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

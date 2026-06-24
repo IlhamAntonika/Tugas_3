@@ -1,0 +1,48 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="85E95F39-E783-9271-AC2D-8FF9E9CD54F2" name="Kurir">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>69220F55-D61F-E849-2F9A-3E95A9DD25E1</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="courier_id" id="B8C626A0-5D7D-3170-1D65-9F0E2C796CFF">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>B65EFDD8-7518-256C-AA4F-3361A23B0FF8</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="courier_name" id="05935158-1280-6358-75CB-C775F85AA778">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>E8A9C21D-9A2F-48C6-0730-049F62604940</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="923BB57C-2A6B-049B-0120-1D7D3E1E16B7" name="Kurir_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>5F72BC15-A5DD-3284-88C7-D3AB9202ABF0</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B8C626A0-5D7D-3170-1D65-9F0E2C796CFF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

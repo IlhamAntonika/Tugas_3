@@ -1,0 +1,179 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="31ED2186-8E6A-695B-0563-B55ECE07A70A" name="Order_Detail">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>ED98AAFB-8859-1D74-F4ED-5E4FA1DC2FDB</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="order_detail_id" id="B945C0D4-E472-94D1-55CC-956867609AF6">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>3CA4FFEA-B086-5562-DE47-BEAD953693D2</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="quantitiy" id="69C05DF3-7C09-9F94-C05F-9C58503FE454">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>8A944826-9C9F-08EF-B110-0402B9C74DB8</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="subtotal" id="29B53961-9FE4-6724-51F5-E0E4875858DF">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>663C0E61-6B52-DD57-5CD9-70F3D21103B9</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="discount" id="138E122E-4AE4-AB1D-41BC-6037D04C8F5E">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>2E8EDD3C-92AA-F432-2D20-F8152C154B2F</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Order_order_id" id="7406F15A-556F-B664-65CA-2D0868B0A91A">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>5C5EAE3E-5C48-651F-BFB3-140CE04B1DA2</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D2BA90F5-DDD2-C53D-F58D-BC3C36A72301" referredColumn="96BFD3E4-82CB-9698-2BF4-89B23D5BF8AC"/>
+</associations>
+</Column>
+<Column name="Product_product_id" id="AB42F464-1427-09F3-6125-6D9B0B8A0F77">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>8FB438E0-B4C5-5767-BA3E-7B1BC6DBC18B</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D7504DEF-8F66-6CBE-DF73-38F81DC297E2" referredColumn="856B85D2-B200-AB28-8599-F47A7D29A287"/>
+</associations>
+</Column>
+<Column name="Order_order_id1" id="C88F5A25-030B-013F-FBD8-4F1A2CC3C320">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>53168ECC-6F8B-E297-8BDA-D28B67F3781D</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="747C61D6-4400-8582-093A-555046561B0C" referredColumn="96BFD3E4-82CB-9698-2BF4-89B23D5BF8AC"/>
+</associations>
+</Column>
+<Column name="Product_product_id1" id="40C25AA2-7AD9-EC85-E266-D0998B4B3E1A">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>8C8BF1FC-17CC-BAE9-A6BC-97728D5683EB</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E3FEB0E7-A499-7FAD-E292-5AD3F2540C0B" referredColumn="856B85D2-B200-AB28-8599-F47A7D29A287"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="65090B9D-E118-9FAD-CE0E-A028BC7C4EFE" name="Order_Detail_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>749F6F46-7CFB-3DB8-37AA-7122BD354D12</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B945C0D4-E472-94D1-55CC-956867609AF6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0D7D1F3B-841E-5F51-EE1D-92D234ADADC9" name="Order_Detail_Order_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>3B958815-5203-307E-2BB7-55563E14128B</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7406F15A-556F-B664-65CA-2D0868B0A91A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8A3F50B3-5AD9-A66E-26DD-D18B6E80B374" name="Order_Detail_Product_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>0F46DB1D-6499-E231-725B-D1061F292A3F</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB42F464-1427-09F3-6125-6D9B0B8A0F77"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="15EFAFA7-D2E9-4D93-7A11-47C2D190AD30" name="Order_Detail_Product_FKv1">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>154B9F6A-764C-87AD-D8AC-D8E096DF1361</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="40C25AA2-7AD9-EC85-E266-D0998B4B3E1A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EEBBA6A5-3A66-4C89-A7D0-5758298BA4E4" name="Order_Detail_Order_FKv1">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>CCC1C14B-BBFF-9082-CF41-D19FA28D511B</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C88F5A25-030B-013F-FBD8-4F1A2CC3C320"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

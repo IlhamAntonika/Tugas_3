@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8DDF05B4-0AD8-D8AB-9E06-5909B8C24574" name="EWalletPayment">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:43:38 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="provider" id="5C50144F-1FBD-468A-D8BE-FB43BBAE50A3">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:51:28 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="phone_number" id="C094B2F3-7A73-1FD3-3A2C-A32EA0C82F9F">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:51:38 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="payment id" id="360F92CC-01F6-2A7D-7B89-0E2ED077E831">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:53:05 UTC</createdTime>
+<generatorID>EE8D9D61-5819-3DA0-7EE6-70E31EDDA677</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<referedAttribute>148489F9-C0D5-9F90-FCF1-48AF61DDDB9D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A343CC75-BAA4-4A1D-73C8-18BCCC15F34F" name="EWalletPayment PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:54:45 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>360F92CC-01F6-2A7D-7B89-0E2ED077E831</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,121 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3EC75675-0900-D316-A0C4-E31AABAD1EFF" name="Payment">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>06168CDB-9F27-1B86-04AA-08BFC660F3CA</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="payment_id" id="31FDF6EF-EE46-BE77-6CF8-3B6E012B1B63">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>148489F9-C0D5-9F90-FCF1-48AF61DDDB9D</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="payment_date" id="F3AC3C1B-55CE-D5AC-2B65-D7C5492E5EAA">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>6F5249BF-0F39-F113-3DBE-BFA64485CC61</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Attribute_3" id="B48BE5D4-B5EB-B642-D5FF-E0F073F09E33">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>C19BDA30-CC5B-314D-B51F-249A6EAE8BB4</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="amount_paid" id="B6CEC17B-3147-65EC-D1B2-13675DC017B3">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>D7847C82-648C-11EE-ACD8-28F74248B135</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="payment_status" id="16633117-AE3F-2B7D-5B16-324B93628D01">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>C85E9203-95D1-83B0-961D-3243AF5B75F5</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Order_order_id" id="C1F072D0-9F05-82A7-42CC-E8D6F42D370C">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>45D2B034-1BAB-DEA4-11B6-47444E3A209B</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="867794F2-B0E2-F422-0186-2B81F3CD7DAC" referredColumn="96BFD3E4-82CB-9698-2BF4-89B23D5BF8AC"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AC9ECBA7-FDD1-7DCF-C460-F250882CD4E6" name="Payment_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>C37D701C-6B2F-4278-AC17-31B5D26E6503</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="31FDF6EF-EE46-BE77-6CF8-3B6E012B1B63"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9BE7CE00-48A1-95DB-3D94-76F6BF3831C1" name="Payment__IDX">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>2BEC2FE3-A6BD-BE1B-F24F-81125AC29501</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="C1F072D0-9F05-82A7-42CC-E8D6F42D370C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="06943F89-DFCD-0DA9-B582-E361C615D0EE" name="Payment_Order_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>2BEC2FE3-A6BD-BE1B-F24F-81125AC29501</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C1F072D0-9F05-82A7-42CC-E8D6F42D370C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

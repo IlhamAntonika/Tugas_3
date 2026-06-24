@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="FF8E49A3-CC28-E18D-62BF-F5AAF615D9FC" containerWithKeyObject="89F69D9D-FEEB-5A70-6C15-D801CB7B7AE8" localFKIndex="2A414D09-D69B-805E-D8D5-22EA66CFF3E4" name="Category_Category_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>A2942315-A69B-8C89-88B7-0380D736401B</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<referredTableLongName>Category</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>89F69D9D-FEEB-5A70-6C15-D801CB7B7AE8</referredTableID>
+<keyObject>7B5E17D7-6687-CA76-5D08-38C8C08FEF52</keyObject>
+<referredKeyID>7B5E17D7-6687-CA76-5D08-38C8C08FEF52</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>category_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

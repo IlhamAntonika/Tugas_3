@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="B34FB9C5-EF9E-5023-7B12-6AFA469D2B68" name="Arc_1">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-13 06:03:55 UTC</createdTime>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<entity>992B85B4-8D5B-C1F7-C03A-B6559E63047F</entity>
+<relations>
+<relationID>82911844-8308-12A5-875F-A7855F6EE359</relationID>
+<relationID>2155D49F-7A65-8E69-EBAA-466AB6249BA0</relationID>
+</relations>
+</Arc>

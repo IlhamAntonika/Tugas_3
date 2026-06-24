@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FBD64D6E-057F-FAF2-1ADC-3A9F75F33C51" name="Category">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:02:43 UTC</createdTime>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="category_id" id="1CB70239-4C34-FA8E-E372-8015D59B23AD">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:03:02 UTC</createdTime>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="category_name" id="896B817A-134B-1500-830A-5D70B1B32045">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:03:22 UTC</createdTime>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="category_id1" id="5CF8100E-2989-2625-0E80-1EBD63579404">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:04:07 UTC</createdTime>
+<generatorID>A2942315-A69B-8C89-88B7-0380D736401B</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>1CB70239-4C34-FA8E-E372-8015D59B23AD</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D890BBD3-760B-99AD-28CE-66AFE0856835" name="Category PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:03:07 UTC</createdTime>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>1CB70239-4C34-FA8E-E372-8015D59B23AD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

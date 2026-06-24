@@ -1,0 +1,48 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2C0E2D26-1657-A2D6-A5DB-19A36C3F10B6" name="PickupLocation">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>8EC98F1B-4A5E-512D-91FD-F6CC11BCD0B8</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="location_id" id="82F531B1-049C-BBC0-8830-9CF315D7066E">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>CF4EE4EC-8321-8AD9-4F96-EFAA2DB0B4E2</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="location_name" id="DBD7C1D1-3934-BE74-1C3D-003FD5B95F4C">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>4C0C3E30-E25D-0270-615D-39A5E1FCF8BD</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FAB4D381-CD89-D0EC-EE8C-EA5F589CAF43" name="PickupLocation_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>1419A8F6-3036-8C4F-A312-CDF03DEDDFE3</generatorID>
+<ownerDesignName>BASDAT MODUL 3 FINALTO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="82F531B1-049C-BBC0-8830-9CF315D7066E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

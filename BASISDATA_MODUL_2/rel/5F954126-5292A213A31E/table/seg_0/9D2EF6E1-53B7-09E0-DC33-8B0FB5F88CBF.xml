@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9D2EF6E1-53B7-09E0-DC33-8B0FB5F88CBF" name="CreditCardPayment">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>DD40F056-89D5-668F-4C58-99AAB4D80D9E</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="card_number" id="3BF55F59-9951-A8E8-DA99-F437FFEF255D">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>37EDB148-4CC5-9123-6F4B-E3F78C9FEF99</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="expiry_date" id="D840DE61-25CF-A6DB-E696-17FBD06B65DF">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>1729F351-C4DC-1247-5CB5-B4165726057C</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Payment_payment_id" id="3CB4EA99-E1A4-8C59-AADE-ED12016BFDF8">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>25A99265-9141-11BC-73F1-4E1EDB8DE858</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="24BF0733-8252-D607-F0CF-3863E84483E5" referredColumn="31FDF6EF-EE46-BE77-6CF8-3B6E012B1B63"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3AE5CF21-1BBF-3B17-BDC4-4B76BC518285" name="CreditCardPayment_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>C9704E02-9BC6-763A-8CBC-ED344D700C1D</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3CB4EA99-E1A4-8C59-AADE-ED12016BFDF8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8F39FB2D-412E-71A3-B274-F3101715542F" name="CreditCardPayment_Payment_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>5A51D625-5E7D-6501-BD67-7944679F3C4D</generatorID>
+<ownerDesignName>BASISDATA_MODUL_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3CB4EA99-E1A4-8C59-AADE-ED12016BFDF8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

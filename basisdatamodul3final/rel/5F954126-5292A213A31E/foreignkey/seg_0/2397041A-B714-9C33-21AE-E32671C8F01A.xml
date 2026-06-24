@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2397041A-B714-9C33-21AE-E32671C8F01A" containerWithKeyObject="9ADB888F-9288-057D-C528-CF1983171742" localFKIndex="7D8EF7C6-9D41-2C0E-F998-2E9E27992E2F" name="BankTransferPayment_Payment_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>7B975ADB-A0B9-50B1-4692-64E45D529E91</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<referredTableLongName>Payment</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3EC75675-0900-D316-A0C4-E31AABAD1EFF</referredTableID>
+<keyObject>AC9ECBA7-FDD1-7DCF-C460-F250882CD4E6</keyObject>
+<referredKeyID>AC9ECBA7-FDD1-7DCF-C460-F250882CD4E6</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>payment_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

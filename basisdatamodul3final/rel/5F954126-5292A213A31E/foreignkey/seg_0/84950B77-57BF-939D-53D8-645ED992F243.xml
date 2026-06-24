@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="84950B77-57BF-939D-53D8-645ED992F243" containerWithKeyObject="69B00F6D-2952-A000-42C8-C84B2FB53E35" localFKIndex="2DDD1AB1-BDA8-A161-D1CD-731084F96A08" name="Order_Kurir_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>82911844-8308-12A5-875F-A7855F6EE359</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<referredTableLongName>Kurir</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>85E95F39-E783-9271-AC2D-8FF9E9CD54F2</referredTableID>
+<keyObject>923BB57C-2A6B-049B-0120-1D7D3E1E16B7</keyObject>
+<referredKeyID>923BB57C-2A6B-049B-0120-1D7D3E1E16B7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>courier_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

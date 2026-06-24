@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AB3CF134-F2F2-5092-6308-6B662AE5AA12" containerWithKeyObject="69B00F6D-2952-A000-42C8-C84B2FB53E35" localFKIndex="B31D30A0-4555-C6AF-334F-77FD251F4B6D" name="Order_PickupLocation_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>2155D49F-7A65-8E69-EBAA-466AB6249BA0</generatorID>
+<ownerDesignName>basdat_modul3</ownerDesignName>
+<referredTableLongName>PickupLocation</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2C0E2D26-1657-A2D6-A5DB-19A36C3F10B6</referredTableID>
+<keyObject>FAB4D381-CD89-D0EC-EE8C-EA5F589CAF43</keyObject>
+<referredKeyID>FAB4D381-CD89-D0EC-EE8C-EA5F589CAF43</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>location_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

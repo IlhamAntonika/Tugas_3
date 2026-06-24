@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="69B00F6D-2952-A000-42C8-C84B2FB53E35" name="Order">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>992B85B4-8D5B-C1F7-C03A-B6559E63047F</generatorID>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="order_id" id="96BFD3E4-82CB-9698-2BF4-89B23D5BF8AC">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>E08BD17F-E39B-94A9-10B0-6FFF2E85C2A2</generatorID>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="order_date" id="D106EA0B-1A07-78DF-738F-6DC4F758C47B">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>43EFED7D-1DB1-BF40-9C8D-FCF0E8A101E4</generatorID>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status" id="31366D1D-EAEC-202A-64EB-E7B3AF0397C0">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>85A16BFD-73C1-5037-AEDE-9638DAD407EE</generatorID>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="total_amount" id="8B3E686E-5E0F-11CB-C4AE-FCDD54DEA7B2">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>E6B1A584-62EC-3DC8-1E1A-57E64359DC49</generatorID>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="notes" id="EC3EFBA6-6772-77E2-7668-CD185F64E934">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>EBF4AF58-DB07-A714-C42E-5F60233C43CF</generatorID>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Costumer_Costumer_ID1" id="BACB2F60-E681-5E39-73D0-4BCF85F83270">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DFE06CD9-7DCB-0106-C1CD-3E2220CC2E91" referredColumn="A2EAB1F5-CD3C-8A63-1A6B-C274350A1024"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="841057B4-ADC1-754A-9EEC-335A328B80AE" name="Order_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>6A512472-2420-D294-3147-F4E024DD3AB9</generatorID>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="96BFD3E4-82CB-9698-2BF4-89B23D5BF8AC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="78CF949A-9EBA-7522-2DF0-C2A5BA8994F3" name="Order_Costumer_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 16:11:17 UTC</createdTime>
+<generatorID>BD3EC722-4977-C60A-3AA9-3E01D6FCE0E3</generatorID>
+<ownerDesignName>BASDAT_PRAK2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BACB2F60-E681-5E39-73D0-4BCF85F83270"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

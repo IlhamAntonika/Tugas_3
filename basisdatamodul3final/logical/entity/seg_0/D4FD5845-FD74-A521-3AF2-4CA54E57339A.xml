@@ -1,0 +1,56 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D4FD5845-FD74-A521-3AF2-4CA54E57339A" name="BankTransferPayment">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:43:28 UTC</createdTime>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>06168CDB-9F27-1B86-04AA-08BFC660F3CA</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="bank_name" id="36C82665-7FC0-E125-F3E5-715CE9EE8340">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:50:29 UTC</createdTime>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="account_number" id="843F58FE-3955-1AB9-7756-0291925C3B7E">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:50:44 UTC</createdTime>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2D5DF65E-226E-C5BE-AAA9-E3101A301B46" name="BankTransferPayment PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:56:44 UTC</createdTime>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+</identifier>
+</identifiers>
+</Entity>

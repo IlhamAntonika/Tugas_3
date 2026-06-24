@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="BASDAT_PRAK1" id="3DC6ED9C-7645-54B9-9260-CFE54310064F" version="3.5">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-02-26 15:29:33 UTC</createdTime>
+<ownerDesignName>BASDAT_PRAK1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>3DC6ED9C-7645-54B9-9260-CFE54310064F</designId>
+</OSDM_Design>

@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F4C04BB5-B5F7-A381-F4E4-1004D30AD246" name="EWalletPayment">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>8DDF05B4-0AD8-D8AB-9E06-5909B8C24574</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="provider" id="2D6D1AD6-6BC7-BCD0-4EB2-088D8E071D62">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>5C50144F-1FBD-468A-D8BE-FB43BBAE50A3</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="phone_number" id="E59F489A-EFC5-A4C3-5F44-35BF319E898F">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>C094B2F3-7A73-1FD3-3A2C-A32EA0C82F9F</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Payment_payment_id" id="D82769D5-9820-510A-1842-EF72E894CA75">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>360F92CC-01F6-2A7D-7B89-0E2ED077E831</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AF1F7314-8D71-54E5-F7C6-35848B9C943C" referredColumn="31FDF6EF-EE46-BE77-6CF8-3B6E012B1B63"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FECC66FE-B64C-15E3-C737-1A9875E46D7A" name="EWalletPayment_PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>A343CC75-BAA4-4A1D-73C8-18BCCC15F34F</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D82769D5-9820-510A-1842-EF72E894CA75"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3946D2CC-E5D3-A4F9-E582-BF04C9D7D2B5" name="EWalletPayment_Payment_FK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 22:38:27 UTC</createdTime>
+<generatorID>EE8D9D61-5819-3DA0-7EE6-70E31EDDA677</generatorID>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D82769D5-9820-510A-1842-EF72E894CA75"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

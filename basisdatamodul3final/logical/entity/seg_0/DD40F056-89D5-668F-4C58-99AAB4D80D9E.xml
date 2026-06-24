@@ -1,0 +1,56 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DD40F056-89D5-668F-4C58-99AAB4D80D9E" name="CreditCardPayment">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:43:19 UTC</createdTime>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>06168CDB-9F27-1B86-04AA-08BFC660F3CA</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="card_number" id="37EDB148-4CC5-9123-6F4B-E3F78C9FEF99">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:44:30 UTC</createdTime>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="expiry_date" id="1729F351-C4DC-1247-5CB5-B4165726057C">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:47:08 UTC</createdTime>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C9704E02-9BC6-763A-8CBC-ED344D700C1D" name="CreditCardPayment PK">
+<createdBy>LENOVO</createdBy>
+<createdTime>2026-03-11 21:56:40 UTC</createdTime>
+<ownerDesignName>basisdatamodul3final</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="5F954126-E9DC-2D50-A92C-5292A213A31E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+</identifier>
+</identifiers>
+</Entity>
